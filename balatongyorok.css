@@ -41,4 +41,5 @@ h1{
 table{
     background-color: #B0D1F1;
     margin: auto;
+    border-collapse: collapse;
 }
