@@ -16,7 +16,7 @@ body{
 
 #cimer{
     float: right;
-    margin-top: -40px;
+    margin-top: -90px;
 }
 
 h1{
@@ -28,10 +28,17 @@ h1{
     width: 450px;
     background-color: #5B9CEA;
     float: left;
+    padding: 30px 15px 30px 15px;
 }
 
 #jobbra{
     width: 450px;
+    padding: 30px 15px 30px 15px;
     background-color: #5B9CEA;
     float: right;
+}
+
+table{
+    background-color: #B0D1F1;
+    margin: auto;
 }
